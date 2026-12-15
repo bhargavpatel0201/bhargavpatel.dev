@@ -2142,3 +2142,39 @@ html.jules-page[data-theme="dark"] body {
   .jules-hero-cta .jules-btn { justify-content: center; width: 100%; }
   .jules-work-card, .jules-card, .jules-skill-category { border-radius: 20px; }
 }
+
+/* Mobile premium correction */
+.jules-hero-avatar { padding: 0; background: #0b1220; }
+.jules-hero-avatar::before { display: none; }
+.jules-hero-avatar-inner { border: 0; }
+@media (max-width: 760px) {
+  .jules-nav-inner { padding: 0.65rem 0.85rem; gap: 0.45rem; }
+  .jules-logo-mark { width: 2rem; height: 2rem; }
+  .jules-nav-links { gap: 0.1rem; margin-left: auto; }
+  .jules-nav-link { padding: 0.45rem 0.38rem; font-size: 0.88rem; }
+  .jules-theme-toggle { display: none; }
+  .jules-nav .jules-btn-cta {
+    padding: 0.55rem 0.75rem;
+    font-size: 0.82rem;
+    line-height: 1.1;
+    white-space: nowrap;
+  }
+  .jules-hero { min-height: auto; padding: 2.6rem 0 3.5rem; }
+  .jules-hero-grid { gap: 2rem; }
+  .jules-hero-photo { order: 2; margin: 0; }
+  .jules-hero-text { order: 1; }
+  .jules-hero-avatar { width: min(72vw, 300px); border-radius: 28px; }
+  .jules-hero-avatar-inner { border-radius: 28px; }
+  .jules-hero-eyebrow { font-size: 0.72rem; letter-spacing: 0.12em; line-height: 1.6; }
+  .jules-hero-pill {
+    display: inline-flex;
+    width: fit-content;
+    max-width: 100%;
+    padding: 0.45rem 0.8rem;
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    line-height: 1.35;
+  }
+  .jules-hero-title { font-size: clamp(2.55rem, 12vw, 3.4rem); line-height: 1.02; max-width: 12ch; }
+  .jules-hero-tagline { font-size: 1rem; line-height: 1.6; }
+}
