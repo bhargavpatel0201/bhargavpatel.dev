@@ -2178,3 +2178,6 @@ html.jules-page[data-theme="dark"] body {
   .jules-hero-title { font-size: clamp(2.55rem, 12vw, 3.4rem); line-height: 1.02; max-width: 12ch; }
   .jules-hero-tagline { font-size: 1rem; line-height: 1.6; }
 }
+@media (max-width: 760px) {
+  .jules-hero { padding-top: 6.5rem; }
+}
