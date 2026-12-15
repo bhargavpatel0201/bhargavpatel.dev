@@ -14,10 +14,6 @@ const NAV_LINKS = [
 const THEME_STORAGE_KEY = "jules-theme"
 
 function getInitialTheme() {
-  try {
-    const stored = localStorage.getItem(THEME_STORAGE_KEY)
-    if (stored === "dark" || stored === "light") return stored
-  } catch (_) {}
   return "dark"
 }
 
