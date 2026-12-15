@@ -260,8 +260,8 @@ export default function PageContent({ scrollToId }) {
             {visibleProjects.map((p, i) => {
               const Wrapper = p.url ? "a" : "article"
               const wrapperProps = p.url
-                ? { href: p.url, target: "_blank", rel: "noopener noreferrer", className: p.featured ? "jules-work-card jules-work-card-featured" : "jules-work-card" }
-                : { className: p.featured ? "jules-work-card jules-work-card-featured" : "jules-work-card" }
+                ? { href: p.url, target: "_blank", rel: "noopener noreferrer", className: p.featured ? "jules-work-card jules-work-card-featured jules-visible" : "jules-work-card jules-visible" }
+                : { className: p.featured ? "jules-work-card jules-work-card-featured jules-visible" : "jules-work-card jules-visible" }
               return (
                 <Wrapper key={i} {...wrapperProps}>
                   <span className="jules-work-tech">{p.tech}</span>
