@@ -18,8 +18,7 @@ function getInitialTheme() {
     const stored = localStorage.getItem(THEME_STORAGE_KEY)
     if (stored === "dark" || stored === "light") return stored
   } catch (_) {}
-  if (typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches) return "dark"
-  return "light"
+  return "dark"
 }
 
 const NAV_OFFSET = 70

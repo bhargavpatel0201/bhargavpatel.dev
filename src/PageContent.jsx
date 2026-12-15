@@ -253,9 +253,10 @@ export default function PageContent({ scrollToId }) {
           <p className="jules-lead">A live AI product, full-stack business applications, and data projects — built to show practical software delivery.</p>
           <div className="jules-project-filters" role="group" aria-label="Filter projects">
             {["All", "AI", "Web", "Data"].map((filter) => (
-              <button key={filter} type="button" className={projectFilter === filter ? "jules-filter-btn jules-filter-btn-active" : "jules-filter-btn"} onClick={() => setProjectFilter(filter)} aria-pressed={projectFilter === filter}>{filter}</button>
+              <button key={filter} type="button" className={projectFilter === filter ? "jules-filter-btn jules-filter-btn-active" : "jules-filter-btn"} onClick={() => setProjectFilter(filter)} aria-pressed={projectFilter === filter}>{filter} ({filter === "All" ? content.projects.length : content.projects.filter((project) => project.category === filter).length})</button>
             ))}
           </div>
+          <p className="jules-project-status" role="status">Showing {visibleProjects.length} {projectFilter === "All" ? "projects" : `${projectFilter} project${visibleProjects.length === 1 ? "" : "s"}`}</p>
           <div className="jules-work-grid">
             {visibleProjects.map((p, i) => {
               const Wrapper = p.url ? "a" : "article"
@@ -269,6 +270,7 @@ export default function PageContent({ scrollToId }) {
                   {p.inProgress && <span className="jules-work-badge">Work in progress</span>}
                   <h3 className="jules-work-title">{p.title}</h3>
                   <p>{p.description}</p>
+                  {p.url && <span className="jules-project-link">{p.category === "AI" ? "Open live AI tool" : "Open project"} ↗</span>}
                 </Wrapper>
               )
             })}

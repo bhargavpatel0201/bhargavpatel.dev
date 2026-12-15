@@ -2051,3 +2051,94 @@ html.jules-page[data-theme="dark"] body {
 @media (max-width: 760px) {
   .jules-proof-bar { grid-template-columns: 1fr; }
 }
+
+/* Premium popular developer portfolio */
+.jules-root {
+  --jules-bg: #070b14;
+  --jules-text: #f4f7fb;
+  --jules-muted: #a8b3c7;
+  --jules-accent: #2dd4bf;
+  --jules-accent-hover: #5eead4;
+  --jules-border: rgba(148, 163, 184, 0.22);
+  background:
+    radial-gradient(circle at 15% 0%, rgba(45, 212, 191, 0.18), transparent 34rem),
+    radial-gradient(circle at 90% 12%, rgba(59, 130, 246, 0.18), transparent 36rem),
+    linear-gradient(180deg, #070b14 0%, #0a1020 48%, #070b14 100%);
+  color: var(--jules-text);
+}
+.jules-root[data-theme="light"] {
+  --jules-bg: #f6f8fc;
+  --jules-text: #0f172a;
+  --jules-muted: #52627a;
+  --jules-accent: #0f766e;
+  --jules-accent-hover: #115e59;
+  --jules-border: rgba(15, 23, 42, 0.14);
+  background:
+    radial-gradient(circle at 15% 0%, rgba(45, 212, 191, 0.16), transparent 34rem),
+    radial-gradient(circle at 90% 12%, rgba(59, 130, 246, 0.14), transparent 36rem),
+    linear-gradient(180deg, #f8fafc, #eef4ff 52%, #f8fafc);
+}
+.jules-container { max-width: 1180px; }
+.jules-nav {
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  background: color-mix(in srgb, var(--jules-bg) 72%, transparent);
+  border-bottom: 1px solid var(--jules-border);
+}
+.jules-hero { padding-top: clamp(4.5rem, 10vw, 8rem); padding-bottom: clamp(4rem, 9vw, 7rem); }
+.jules-hero-title {
+  font-size: clamp(3rem, 8vw, 6.4rem);
+  line-height: 0.98;
+  letter-spacing: -0.055em;
+  max-width: 11ch;
+}
+.jules-hero-title em {
+  background: linear-gradient(90deg, #2dd4bf, #60a5fa, #a78bfa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.jules-hero-tagline { font-size: clamp(1.05rem, 2vw, 1.28rem); line-height: 1.65; max-width: 42rem; }
+.jules-hero-avatar {
+  border-radius: 32px;
+  border: 1px solid rgba(45, 212, 191, 0.35);
+  box-shadow: 0 30px 90px rgba(45, 212, 191, 0.18), 0 24px 60px rgba(0,0,0,0.35);
+  overflow: hidden;
+}
+.jules-btn, .jules-filter-btn, .jules-copy-email { border-radius: 999px; }
+.jules-btn-primary {
+  background: linear-gradient(135deg, #14b8a6, #2563eb);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 14px 36px rgba(20, 184, 166, 0.28);
+}
+.jules-proof-bar div, .jules-card, .jules-work-card, .jules-skill-category, .jules-contact-form {
+  background: color-mix(in srgb, var(--jules-bg) 82%, #ffffff 6%);
+  border: 1px solid var(--jules-border);
+  border-radius: 24px;
+  box-shadow: 0 22px 60px rgba(0,0,0,0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+.jules-section { padding-top: clamp(4rem, 8vw, 6.5rem); padding-bottom: clamp(4rem, 8vw, 6.5rem); }
+.jules-section-title { font-size: clamp(2.2rem, 5vw, 3.8rem); letter-spacing: -0.04em; }
+.jules-work-grid { gap: 1.25rem; }
+.jules-work-card { padding: 1.6rem; min-height: 100%; }
+.jules-work-card:hover { transform: translateY(-6px); border-color: rgba(45,212,191,0.55); }
+.jules-work-card-featured {
+  background: linear-gradient(145deg, rgba(20,184,166,0.18), rgba(37,99,235,0.14)), color-mix(in srgb, var(--jules-bg) 86%, #ffffff 5%);
+}
+.jules-project-status { color: var(--jules-muted); font-weight: 700; margin: -0.5rem 0 1.25rem; }
+.jules-project-link { display: inline-flex; margin-top: 1rem; color: var(--jules-accent); font-weight: 800; }
+.jules-skill-category { color: var(--jules-text); }
+@media (max-width: 760px) {
+  .jules-nav-inner { gap: 0.65rem; padding-left: 1rem; padding-right: 1rem; }
+  .jules-nav-links { gap: 0.85rem; margin-left: auto; }
+  .jules-nav-link { font-size: 0.92rem; }
+  .jules-nav-links .jules-nav-link:first-child { display: none; }
+  .jules-theme-toggle { flex: 0 0 auto; }
+  .jules-hero-title { font-size: clamp(2.75rem, 14vw, 4.2rem); }
+  .jules-hero-cta { display: grid; grid-template-columns: 1fr; }
+  .jules-hero-cta .jules-btn { justify-content: center; width: 100%; }
+  .jules-work-card, .jules-card, .jules-skill-category { border-radius: 20px; }
+}
