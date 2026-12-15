@@ -121,13 +121,19 @@ export default function App() {
             <div className="jules-container">
               <div className="jules-hero-grid">
                 <div className="jules-hero-text">
-                  <p className="jules-hero-eyebrow">Python & Software Developer · M.S. Computer Science</p>
-                  <span className="jules-hero-pill jules-hero-pill-opportunities">Open to opportunities</span>
-                  <h1 className="jules-hero-title">Building data‑driven <em>software</em>.</h1>
-                  <p className="jules-hero-tagline">I'm Bhargav Patel — The Code Architect, focused on Python, Java, modern web (HTML, CSS, JavaScript), and data analysis to ship reliable, scalable solutions.</p>
+                  <p className="jules-hero-eyebrow">Software Developer · Python · Django · React</p>
+                  <span className="jules-hero-pill jules-hero-pill-opportunities">Open to entry-level software roles</span>
+                  <h1 className="jules-hero-title">Building practical software for <em>real workflows</em>.</h1>
+                  <p className="jules-hero-tagline">I'm Bhargav Patel, a Rowan University M.S. Computer Science graduate. I build full-stack applications with Python, Django, React, JavaScript, MySQL, and REST APIs — including a live AI tool for creating LinkedIn posts and images.</p>
                   <div className="jules-hero-cta">
-                    <a href="#work" className="jules-btn jules-btn-primary" onClick={(e) => { e.preventDefault(); scrollToId("work"); }}>View my work</a>
-                    <a href="#contact" className="jules-btn jules-btn-outline" onClick={(e) => { e.preventDefault(); scrollToId("contact"); }}>Get in touch</a>
+                    <a href="#work" className="jules-btn jules-btn-primary" onClick={(e) => { e.preventDefault(); scrollToId("work"); }}>View projects</a>
+                    <a href="/BHARGAV_RESUME.pdf" download="Bhargav_Patel_Resume.pdf" className="jules-btn jules-btn-outline">Download resume</a>
+                    <a href="#contact" className="jules-btn jules-btn-outline" onClick={(e) => { e.preventDefault(); scrollToId("contact"); }}>Contact me</a>
+                  </div>
+                  <div className="jules-proof-bar" aria-label="Portfolio highlights">
+                    <div><strong>3.75 GPA</strong><span>Rowan M.S. Computer Science</span></div>
+                    <div><strong>Live AI product</strong><span>LinkedIn post + image generator</span></div>
+                    <div><strong>Full-stack focus</strong><span>Django · React · MySQL · REST APIs</span></div>
                   </div>
                 </div>
                 <div className="jules-hero-photo" aria-hidden={isProfileImgOk ? "false" : "true"}>

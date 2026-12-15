@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import { FaPython, FaJava, FaHtml5, FaCss3Alt, FaJs, FaBootstrap, FaGitAlt, FaGithub, FaInstagram, FaLinux, FaNetworkWired, FaCode, FaPhone, FaMapMarkerAlt } from "react-icons/fa"
+import { FaPython, FaJava, FaHtml5, FaCss3Alt, FaJs, FaBootstrap, FaGitAlt, FaGithub, FaLinux, FaReact, FaServer, FaCheckCircle, FaCopy, FaNetworkWired, FaCode, FaPhone, FaMapMarkerAlt } from "react-icons/fa"
 import { SiDjango, SiMysql, SiSqlite } from "react-icons/si"
 import { DiDatabase } from "react-icons/di"
 import { MdEmail } from "react-icons/md"
@@ -79,20 +79,20 @@ function ContactForm() {
 
 const SECTION_CONTENT = {
   about: {
-    objective: "Detail-oriented Python and software developer with a strong foundation in Java, modern web technologies (HTML, CSS, JavaScript), advanced database management, and data analysis. Experienced in Agile software engineering principles and seeking an entry-level role where I can build reliable, scalable, and data-driven applications.",
+    objective: "Computer Science M.S. graduate with hands-on full-stack development and software testing experience. I build reliable web applications and business data workflows with Python, Django, React, JavaScript, MySQL, and REST APIs, with strengths in careful debugging, clear documentation, and dependable follow-through in Agile teams.",
     highlights: [
-      "Job portal web application built with Django, Python, and MySQL.",
-      "Inventory management system designed with SQL-heavy database modeling.",
-      "Data mining and earthquake risk analysis project using Python, R, and RapidMiner.",
-      "Cloud computing & IoT coursework using Microsoft Azure for practical deployments.",
+      "Live AI LinkedIn post + image generator published at aiadsbypatel.online.",
+      "Inventory, order, customer, and sales workflows backed by normalized MySQL design.",
+      "Django job portal with role-based authentication, search, applications, and resume uploads.",
+      "Manual testing, defect tracking, Agile sprints, and Git/GitHub pull-request workflows.",
     ],
     education: [
-      { degree: "Master of Science in Computer Science (3.475 GPA)", school: "Rowan University", period: "Aug. 2024 – May 2026" },
-      { degree: "Bachelor of Engineering in Computer Engineering (9.07 CGPA)", school: "Gujarat Technological University", period: "March 2021 – May 2024" },
+      { degree: "Master of Science in Computer Science · GPA 3.75/4.0", school: "Rowan University", period: "Aug. 2024 – May 2026" },
+      { degree: "Bachelor of Engineering in Computer Engineering", school: "Gujarat Technological University", period: "March 2021 – May 2024" },
     ],
     experience: [
-      { role: "Full Stack Developer (Web Developer)", company: "CREST INFOTECH", period: "Jan. 2024 – April 2024", points: ["Developed responsive web pages using HTML, CSS, and JavaScript.", "Integrated backend services using Python and MySQL.", "Assisted in building dynamic web applications following industry standards.", "Collaborated with team members to debug and enhance application performance."] },
-      { role: "Full Stack Developer (Web Developer)", company: "QSpiders", period: "Jul. 2023 – Aug. 2023", points: ["Built an online laptop shopping cart system using HTML, CSS, and JavaScript.", "Strengthened knowledge of SQL, Java, and web technologies.", "Performed basic manual testing to ensure application quality."] },
+      { role: "Full Stack Engineer", company: "Crest Infotech · Ahmedabad, India", period: "Jan. 2023 – Apr. 2024", points: ["Developed and integrated Django backend services with MySQL databases and REST endpoints for reliable application data flow.", "Built responsive, cross-browser pages from design mockups using HTML, CSS, and JavaScript.", "Investigated QA-reported defects, verified fixes before release, and collaborated in two-week Agile sprints using Git/GitHub pull requests."] },
+      { role: "Software Engineer", company: "QSpiders · Ahmedabad, India", period: "Jan. 2022 – Dec. 2022", points: ["Developed an online laptop retail application with product catalog, shopping cart, and checkout workflows.", "Translated business requirements into working features using Java, HTML, CSS, JavaScript, Bootstrap, and SQL.", "Created and executed manual test cases, documented defects, and checked acceptance criteria before release."] },
     ],
     certifications: [
       { name: "Data Science & Machine Learning Basic to Advance", pdf: "Data-Science-and-Machine-Learning-Basic-to-Advance.pdf" },
@@ -104,10 +104,11 @@ const SECTION_CONTENT = {
     ],
   },
   projects: [
-    { title: "Job Portal Web Application", tech: "Python, Django", highlight: "GitHub", description: "Django job portal where recruiters post jobs and job seekers apply with resumes—includes role-based auth, profiles, search, and application tracking.", url: "https://github.com/bhargavpatel0201/JobPortal" },
-    { title: "Inventory Management System", tech: "PHP, MySQL, HTML/CSS/JavaScript", highlight: "GitHub", description: "Full-stack project focused on MySQL database design and PHP frontend. Manages inventory, orders, and customer records with normalized tables, stored procedures, and efficient queries.", url: "https://github.com/bhargavpatel0201/InventoryManagementSystem" },
-    { title: "Earthquake Prediction and Risk Analysis", tech: "Data Mining, Python, R", highlight: "Data mining & risk", description: "Data mining project analyzing historical earthquake data to identify patterns, predict magnitudes, and highlight high-risk regions for improved disaster preparedness.", url: "https://github.com/bhargavpatel0201/Earthquake-Prediction-and-Risk-Analysis" },
-    { title: "Chef-Centric Website Redesign", tech: "React, AI-Assisted Redesign", highlight: "Live Demo", description: "Redesigned Julius Silvert's chef-focused website in class using AI-assisted design and React implementation, with an emphasis on modern UI, visual hierarchy, and responsive layout.", url: "https://redesign-react.vercel.app/" },
+    { title: "AI LinkedIn Post + Image Generator", category: "AI", tech: "Python · Web App · Gemini · Replicate", highlight: "Live product", featured: true, description: "Built and published a live web tool that generates LinkedIn post copy and matching header images from a topic and tone, with server-side AI keys and a copy-ready publishing flow.", url: "https://aiadsbypatel.online" },
+    { title: "Inventory Management System", category: "Web", tech: "MySQL · SQL · PHP · JavaScript", highlight: "Business workflow", description: "Designed a normalized relational database for inventory, orders, customers, and sales transactions, with multi-table joins and stored procedures for stock visibility and sales reporting.", url: "https://github.com/bhargavpatel0201/InventoryManagementSystem" },
+    { title: "Job Portal Web Application", category: "Web", tech: "Python · Django · MySQL · Bootstrap", highlight: "Full-stack app", description: "Built a recruitment platform with role-based authentication for recruiters and job seekers, job posting and search, applications, resume uploads, and organized Django ORM data models.", url: "https://github.com/bhargavpatel0201/JobPortal" },
+    { title: "Chef-Centric Website Redesign", category: "Web", tech: "React · JavaScript · Responsive UI", highlight: "Live demo", description: "Redesigned a chef-focused website with React, emphasizing modern UI, visual hierarchy, and responsive layout across screen sizes.", url: "https://redesign-react.vercel.app/" },
+    { title: "Earthquake Prediction and Risk Analysis", category: "Data", tech: "Python · R · Data Mining", highlight: "Data analysis", description: "Analyzed historical earthquake data to identify patterns, predict magnitudes, and highlight high-risk regions for improved disaster preparedness.", url: "https://github.com/bhargavpatel0201/Earthquake-Prediction-and-Risk-Analysis" },
   ],
   skills: {
     Languages: [
@@ -117,6 +118,8 @@ const SECTION_CONTENT = {
     ],
     Framework: [
       { icon: SiDjango, name: "Django" },
+      { icon: FaReact, name: "React" },
+      { icon: FaServer, name: "REST APIs" },
     ],
     Frontend: [
       { icon: FaHtml5, name: "HTML" },
@@ -132,28 +135,40 @@ const SECTION_CONTENT = {
       { icon: FaGitAlt, name: "Git" },
       { icon: FaGithub, name: "GitHub" },
       { icon: FaLinux, name: "Linux" },
-      { icon: FaCode, name: "Microsoft Azure" },
-      { icon: FaCode, name: "RapidMiner" },
+      { icon: FaCode, name: "VS Code" },
+      { icon: FaCode, name: "Vercel" },
     ],
     "Core Concepts": [
       { icon: FaCode, name: "Data Structures" },
       { icon: FaCode, name: "OOP" },
       { icon: FaNetworkWired, name: "Computer Networks" },
       { icon: FaCode, name: "Agile Methodology" },
-      { icon: FaCode, name: "Functional Programming (Decorators, higher-order functions)" },
+      { icon: FaCheckCircle, name: "Manual & Functional Testing" },
+      { icon: FaCode, name: "SDLC & Debugging" },
     ],
   },
   contact: [
     { label: "GitHub", url: "https://github.com/bhargavpatel0201", icon: FaGithub },
-    { label: "Instagram", url: "https://www.instagram.com/bhargav0201/", icon: FaInstagram },
     { label: "Email", url: "mailto:bhargav.patel.ce@gmail.com", icon: MdEmail },
     { label: "Phone", url: "tel:+18565264244", icon: FaPhone },
-    { label: "Location", url: "https://www.google.com/maps/search/?api=1&query=Mount+Laurel+New+Jersey+USA", icon: FaMapMarkerAlt },
+    { label: "Resume", url: "/BHARGAV_RESUME.pdf", icon: FaCode, download: "Bhargav_Patel_Resume.pdf" },
   ],
 }
 
 export default function PageContent({ scrollToId }) {
   const content = SECTION_CONTENT
+  const [projectFilter, setProjectFilter] = useState("All")
+  const [emailCopied, setEmailCopied] = useState(false)
+  const visibleProjects = projectFilter === "All" ? content.projects : content.projects.filter((project) => project.category === projectFilter)
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText("bhargav.patel.ce@gmail.com")
+      setEmailCopied(true)
+      window.setTimeout(() => setEmailCopied(false), 2500)
+    } catch (_) {
+      window.location.href = "mailto:bhargav.patel.ce@gmail.com"
+    }
+  }
 
   useEffect(() => {
     const els = document.querySelectorAll(".jules-section-head, .jules-lead, .jules-card, .jules-work-card, .jules-skill-category, .jules-contact-form")
@@ -229,44 +244,28 @@ export default function PageContent({ scrollToId }) {
             </section>
           </div>
 
-          <section className="jules-card jules-card-certifications">
-            <div className="jules-card-header">
-              <h3 className="jules-h3">Certifications (Udemy)</h3>
-            </div>
-            <ul className="jules-cert-list">
-              {content.about.certifications.map((c, i) => (
-                <li key={i} className="jules-cert-item">
-                  <span className="jules-cert-name">{typeof c === "string" ? c : c.name}</span>
-                  {typeof c === "object" && c.pdf && (
-                    <a
-                      href={`/udemy-certificates/${encodeURIComponent(c.pdf)}`}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="jules-cert-link"
-                    >
-                      View certificate
-                    </a>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </section>
         </div>
       </section>
 
       <section id="work" className="jules-section jules-section-alt">
         <div className="jules-container">
           <h2 className="jules-section-head">Selected work</h2>
-          <p className="jules-lead">Complete projects in Python & Django</p>
+          <p className="jules-lead">A live AI product, full-stack business applications, and data projects — built to show practical software delivery.</p>
+          <div className="jules-project-filters" role="group" aria-label="Filter projects">
+            {["All", "AI", "Web", "Data"].map((filter) => (
+              <button key={filter} type="button" className={projectFilter === filter ? "jules-filter-btn jules-filter-btn-active" : "jules-filter-btn"} onClick={() => setProjectFilter(filter)} aria-pressed={projectFilter === filter}>{filter}</button>
+            ))}
+          </div>
           <div className="jules-work-grid">
-            {content.projects.map((p, i) => {
+            {visibleProjects.map((p, i) => {
               const Wrapper = p.url ? "a" : "article"
               const wrapperProps = p.url
-                ? { href: p.url, target: "_blank", rel: "noopener noreferrer", className: "jules-work-card" }
-                : { className: "jules-work-card" }
+                ? { href: p.url, target: "_blank", rel: "noopener noreferrer", className: p.featured ? "jules-work-card jules-work-card-featured" : "jules-work-card" }
+                : { className: p.featured ? "jules-work-card jules-work-card-featured" : "jules-work-card" }
               return (
                 <Wrapper key={i} {...wrapperProps}>
                   <span className="jules-work-tech">{p.tech}</span>
+                  {p.highlight && <span className="jules-work-highlight">{p.highlight}</span>}
                   {p.inProgress && <span className="jules-work-badge">Work in progress</span>}
                   <h3 className="jules-work-title">{p.title}</h3>
                   <p>{p.description}</p>
@@ -305,7 +304,7 @@ export default function PageContent({ scrollToId }) {
         <div className="jules-container jules-contact-wrap">
           <div className="jules-contact-intro">
             <h2 className="jules-section-head">Connect <em>with me</em></h2>
-            <p className="jules-lead">Whether you have a project in mind, a question, or just want to say hello — I'm here and would love to hear from you.</p>
+            <p className="jules-lead">I am open to entry-level software engineering opportunities. Send me a message about a role, project, or collaboration.</p>
             <ContactForm />
           </div>
           <div className="jules-connect">
@@ -327,7 +326,8 @@ export default function PageContent({ scrollToId }) {
                 )
               })}
             </div>
-            <p className="jules-contact-details">bhargav.patel.ce@gmail.com · <a href="tel:+18565264244">+1 856-526-4244</a> · Mount Laurel, NJ</p>
+            <button type="button" className="jules-copy-email" onClick={copyEmail}><FaCopy aria-hidden /> {emailCopied ? "Email copied ✓" : "Copy email"}</button>
+            <p className="jules-contact-details">bhargav.patel.ce@gmail.com · <a href="tel:+18565264244">+1 856-526-4244</a></p>
           </div>
         </div>
       </section>
@@ -341,10 +341,9 @@ export default function PageContent({ scrollToId }) {
           <nav className="jules-footer-connect">
             <span>Connect</span>
             <a href="mailto:bhargav.patel.ce@gmail.com">Email</a>
-            <a href="https://www.instagram.com/bhargav0201/" target="_blank" rel="noopener noreferrer">Instagram</a>
             <a href="https://github.com/bhargavpatel0201" target="_blank" rel="noopener noreferrer">GitHub</a>
           </nav>
-          <p className="jules-footer-credit">© {new Date().getFullYear()} Bhargav Patel · The Code Architect</p>
+          <p className="jules-footer-credit">© {new Date().getFullYear()} Bhargav Patel · Software Developer</p>
         </div>
       </footer>
     </>

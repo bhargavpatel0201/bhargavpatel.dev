@@ -1968,3 +1968,86 @@ html.jules-page[data-theme="dark"] body {
   color: var(--jules-muted);
   margin: 0;
 }
+/* Software portfolio refresh */
+.jules-root {
+  --jules-accent: #0f766e;
+  --jules-accent-hover: #115e59;
+}
+.jules-root[data-theme="dark"] {
+  --jules-accent: #2dd4bf;
+  --jules-accent-hover: #5eead4;
+}
+.jules-proof-bar {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 28px;
+}
+.jules-proof-bar div {
+  border: 1px solid var(--jules-border);
+  border-radius: 16px;
+  padding: 14px;
+  background: color-mix(in srgb, var(--jules-bg) 88%, var(--jules-accent) 12%);
+}
+.jules-proof-bar strong,
+.jules-proof-bar span { display: block; }
+.jules-proof-bar strong { color: var(--jules-text); margin-bottom: 4px; }
+.jules-proof-bar span { color: var(--jules-muted); font-size: 0.9rem; line-height: 1.35; }
+.jules-project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 22px 0 26px;
+}
+.jules-filter-btn {
+  border: 1px solid var(--jules-border);
+  background: transparent;
+  color: var(--jules-text);
+  border-radius: 999px;
+  padding: 9px 18px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.jules-filter-btn:hover { border-color: var(--jules-accent); color: var(--jules-accent); }
+.jules-filter-btn-active {
+  background: var(--jules-accent);
+  border-color: var(--jules-accent);
+  color: #fff;
+}
+.jules-root[data-theme="dark"] .jules-filter-btn-active { color: #04211d; }
+.jules-work-card-featured {
+  outline: 2px solid color-mix(in srgb, var(--jules-accent) 65%, transparent);
+  box-shadow: 0 18px 45px rgba(15, 118, 110, 0.16);
+}
+.jules-work-highlight {
+  display: inline-flex;
+  width: fit-content;
+  margin-top: 10px;
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: color-mix(in srgb, var(--jules-accent) 14%, transparent);
+  color: var(--jules-accent);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.jules-copy-email {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  border: 1px solid var(--jules-border);
+  background: transparent;
+  color: var(--jules-text);
+  border-radius: 999px;
+  padding: 10px 16px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.jules-copy-email:hover { border-color: var(--jules-accent); color: var(--jules-accent); }
+@media (max-width: 760px) {
+  .jules-proof-bar { grid-template-columns: 1fr; }
+}
