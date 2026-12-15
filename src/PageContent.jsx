@@ -306,7 +306,7 @@ export default function PageContent({ scrollToId }) {
         <div className="jules-container jules-contact-wrap">
           <div className="jules-contact-intro">
             <h2 className="jules-section-head">Connect <em>with me</em></h2>
-            <p className="jules-lead">I am open to entry-level software engineering opportunities. Send me a message about a role, project, or collaboration.</p>
+            <p className="jules-lead">I am open to software engineering opportunities. Send me a message about a role, project, or collaboration.</p>
             <ContactForm />
           </div>
           <div className="jules-connect">
